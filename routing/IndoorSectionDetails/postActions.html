@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no">
-  <meta name="description" content="API docs for the truckType property from the VehicleSpecification class, for the Dart programming language.">
-  <title>truckType property - VehicleSpecification class - transport library - Dart API</title>
+  <meta name="description" content="API docs for the postActions property from the IndoorSectionDetails class, for the Dart programming language.">
+  <title>postActions property - IndoorSectionDetails class - routing library - Dart API</title>
 
 
   
@@ -29,11 +29,11 @@
   <span id="sidenav-left-toggle" class="material-symbols-outlined" role="button" tabindex="0">menu</span>
   <ol class="breadcrumbs gt-separated dark hidden-xs">
     <li><a href="../../index.html">here_sdk</a></li>
-    <li><a href="../../transport/transport-library.html">transport.dart</a></li>
-    <li><a href="../../transport/VehicleSpecification-class.html">VehicleSpecification</a></li>
-    <li class="self-crumb"><span class="deprecated">truckType</span> property</li>
+    <li><a href="../../routing/routing-library.html">routing.dart</a></li>
+    <li><a href="../../routing/IndoorSectionDetails-class.html">IndoorSectionDetails</a></li>
+    <li class="self-crumb">postActions property</li>
   </ol>
-  <div class="self-name">truckType</div>
+  <div class="self-name">postActions</div>
   <form class="search navbar-right" role="search">
     <input type="text" id="search-box" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
   </form>
@@ -54,38 +54,40 @@
 <div
     id="dartdoc-main-content"
     class="main-content"
-    data-above-sidebar="transport&#47;VehicleSpecification-class-sidebar.html"
+    data-above-sidebar="routing&#47;IndoorSectionDetails-class-sidebar.html"
     data-below-sidebar="">
     <div>
-<h1><span class="kind-property">truckType</span> property 
+<h1><span class="kind-property">postActions</span> property 
 </h1></div>
 
-      <section class="multi-line-signature">
-        
-  <div>
-    <ol class="annotation-list">
-        <li>@Deprecated(&quot;Will be removed in v4.27.0. Use `VehicleSpecification.truckCategory` instead.&quot;)</li>
-    </ol>
-  </div>
-        <a class="deprecated" href="../../transport/TruckType.html">TruckType</a>
-        <span class="name deprecated">truckType</span>
-        <div class="features"><span class="feature">getter/setter pair</span></div>
 
-      </section>
+        
+  <section id="getter">
+
+    <section class="multi-line-signature">
       
+      <span class="returntype">List<span class="signature">&lt;<wbr><span class="type-parameter"><a href="../../routing/IndoorManeuver-class.html">IndoorManeuver</a></span>&gt;</span></span>
+      <span class="name ">postActions</span>
+      
+
+    </section>
+
+    
 <section class="desc markdown">
-  <p>Will be replaced with <code>truckCategory</code> when the <code>TruckSpecification</code> will be replaced by <code>VehicleSpecification</code>.
-Defines the type of truck.
-Defaults to <a href="../../transport/TruckType.html">TruckType.straight</a>.
-Rendering <code>sdk.mapview.TruckProfile</code>: <a class="deprecated" href="../../transport/VehicleSpecification/truckType.html">VehicleSpecification.truckType</a> is ignored and has no effect.</p>
+  <p>The list of post actions for this section.
+Post actions are actions that occur after traversing the section, such as
+wait actions at via waypoints with stopDuration. These actions are not part of the
+regular maneuvers but represent additional requirements for completing the section.
+Gets the list of post actions for this section.</p>
 </section>
 
-      
+    
 <section class="summary source-code" id="source">
   <h2><span>Implementation</span></h2>
-  <pre class="language-dart"><code class="language-dart">@Deprecated(&quot;Will be removed in v4.27.0. Use `VehicleSpecification.truckCategory` instead.&quot;)
-TruckType truckType;</code></pre>
+  <pre class="language-dart"><code class="language-dart">List&lt;IndoorManeuver&gt; get postActions;</code></pre>
 </section>
+
+  </section>
 
 
 </div> <!-- /.main-content -->
@@ -100,13 +102,13 @@ TruckType truckType;</code></pre>
 
 <ol class="breadcrumbs gt-separated dark hidden-l" id="sidebar-nav">
     <li><a href="../../index.html">here_sdk</a></li>
-    <li><a href="../../transport/transport-library.html">transport</a></li>
-    <li><a href="../../transport/VehicleSpecification-class.html">VehicleSpecification</a></li>
-    <li class="self-crumb"><span class="deprecated">truckType</span> property</li>
+    <li><a href="../../routing/routing-library.html">routing</a></li>
+    <li><a href="../../routing/IndoorSectionDetails-class.html">IndoorSectionDetails</a></li>
+    <li class="self-crumb">postActions property</li>
 </ol>
 
 
-  <h5>VehicleSpecification class</h5>
+  <h5>IndoorSectionDetails class</h5>
   <div id="dartdoc-sidebar-left-content"></div>
 </div><!--/.sidebar-offcanvas-->
 
@@ -118,7 +120,7 @@ TruckType truckType;</code></pre>
 <footer>
   <span class="no-break">
     here_sdk
-      4.26.5
+      4.27.0
   </span>
 
   
